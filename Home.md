@@ -1,1 +1,1 @@
-Welcome to the Socks_Xam wiki!
+I don't know how to make this wiki page, but I try.
